@@ -1,0 +1,6 @@
+{
+  "name": "The Neighbours Cafe Accounting",
+  "description": "Luxury daily accounting management system for THE NEIGHBOURS CAFE powered by Google Sheets with automated daily, weekly, monthly, and yearly reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
